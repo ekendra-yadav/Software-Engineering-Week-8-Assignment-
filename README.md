@@ -47,7 +47,7 @@ project activities using Agile practices.
     customer information.
 
 ## Project Management and Tools
-
+``
   -----------------------------------------------------------------------
   Tool                                Purpose
   ----------------------------------- -----------------------------------
@@ -68,6 +68,7 @@ project activities using Agile practices.
   Microsoft Word                      Preparing the final project report
                                       and documentation.
   -----------------------------------------------------------------------
+  ``
 
 ## Project Deliverables
 
@@ -85,7 +86,7 @@ project activities using Agile practices.
 -   Final project report
 
 ## Team Members and Responsibilities
-
+``
   -----------------------------------------------------------------------
   Team Member             Assigned Role           Main Responsibilities
   ----------------------- ----------------------- -----------------------
@@ -108,7 +109,7 @@ project activities using Agile practices.
                                                   and GitHub version
                                                   control.
   -----------------------------------------------------------------------
-
+``
 All team members also contributed to project discussions, reviewing
 requirements, monitoring progress, and preparing the final report.
 
